@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Gallery</title>
+    <link rel="stylesheet" href="Style.css">
+    <style>.album-section { margin-bottom: 20px; } .album-title { font-size: 12px; font-weight: 800; color: #a38cf7; margin-bottom: 8px; border-bottom: 1px solid #eee; padding-bottom: 4px; }</style>
+</head>
+<body>
+    <div class="main-hub-container">
+        <section class="hub-card">
+            <div class="profile-header">
+                <div class="profile-pic-box"><img src="mari.jfif" alt="Christine Marie " class="profile-img"></div>
+                <div><h2 class="user-name">Christine Marie S. Tuason</h2><p class="role-text">Office Administration Student</p></div>
+            </div>
+            <hr class="cute-divider">
+            <div class="nav-flex-wrapper">
+                <aside class="internal-side-panel" id="sidePanel">
+                    <button class="toggle-btn" onclick="togglePanel()">☰</button>
+                    <a href="Index.html" class="logout-btn">Log Out</a>
+                </aside>
+                <div class="button-nav-line">
+                    <a href="TuasonProfile.html" class="cute-btn">About Me</a>
+                    <a href="TuasonGallery.html" class="cute-btn">Gallery</a>
+                    <a href="TuasonEducational.html" class="cute-btn">Educational Background</a>
+                    <a href="TuasonOAd.html" class="cute-btn">Office Administration</a>
+                </div>
+            </div>
+            <div class="album-section">
+                <h3 class="album-title">M A N I L A  T O U R</h3>
+                <div class="insta-grid">
+                    <div class="insta-item"><img src="T6.jfif"></div>
+                    <div class="insta-item"><img src="T1.jfif"></div>
+                    <div class="insta-item"><img src="T2.jfif"></div>
+                    <div class="insta-item"><img src="T5.jfif"></div>
+                </div>
+            </div>
+            <div class="album-section">
+                <h3 class="album-title">C O F</h3>
+                <div class="insta-grid">
+                    <div class="insta-item"><img src="T7.jfif"></div>
+                    <div class="insta-item"><img src="T8.jfif"></div>
+                    <div class="insta-item"><img src="T9.jfif"></div>
+                    <div class="insta-item"><img src="jsprom.jfif"></div>
+                    <div class="insta-item"><img src="T4.jfif"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script>function togglePanel() { document.getElementById('sidePanel').classList.toggle('collapsed'); }</script>
+</body>
+</html>

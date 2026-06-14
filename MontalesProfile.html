@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <div class="main-hub-container">
+        <section class="hub-card">
+            <div class="welcome-banner"><h3>Welcome to my digital profile! ✨</h3></div>
+            <div class="profile-header">
+                <div class="profile-pic-box"><img src="dani0.jfif" alt="Daniela" class="profile-img"></div>
+                <div>
+                    <h2 class="user-name">Daniela A. Montales</h2>
+                    <p class="role-text">Office Administration Student</p>
+                </div>
+            </div>
+            <hr class="cute-divider">
+            <div class="nav-flex-wrapper">
+                <aside class="internal-side-panel" id="sidePanel">
+                    <button class="toggle-btn" onclick="togglePanel()">☰</button>
+                    <a href="Index.html" class="logout-btn">Log Out</a>
+                </aside>
+                <div class="button-nav-line">
+                    <a href="MontalesProfile.html" class="cute-btn">About Me</a>
+                    <a href="MontalesGallery.html" class="cute-btn">Gallery</a>
+                    <a href="MontalesEducational.html" class="cute-btn">Educational Background</a>
+                    <a href="MontalesOAd.html" class="cute-btn">Office Administration</a>
+                </div>
+            </div>
+            <div class="scroll-content">
+                <div class="bubble-grid-container">
+                    <div class="bubble-box full-width">
+                        <strong>Introduction</strong>
+                        <p>Hi there! I’m Daniela, a BSOAD student at the University of Antique. I’m driven by a love for growth, a commitment to my studies, and a goal to climb the career ladder through hard work and consistent dedication.</p>
+                    </div>
+                    <div class="bubble-box full-width slim-box"><strong>Bio</strong><p><em>"Esse quam videri."</em></p></div>
+                    <div class="bubble-box"><strong>Personality</strong><p>ENTP-T (Debater)</p></div>
+                    <div class="bubble-box"><strong>Zodiac</strong><p>Sagittarius ♐️</p></div>
+                    <div class="bubble-box"><strong>Birthday & Age</strong><p>Dec 14, 2003 (22 years old)</p></div>
+                    <div class="bubble-box"><strong>Address</strong><p>Brgy. Bitadton Sur, Culasi, Antique</p></div>
+                    <div class="bubble-box"><strong>Interests</strong><div><span class="tag">+movies</span> <span class="tag">+music</span> <span class="tag">+sunset</span> <span class="tag">+kpop</span> <span class="tag">+exploring</span></div></div>
+                    <div class="bubble-box"><strong>Hobbies</strong><div><span class="tag">+Dancing</span> <span class="tag">+Singing</span> <span class="tag">+Reading</span> <span class="tag">+Sleeping</span></div></div>
+                    <div class="bubble-box full-width">
+                        <strong>Movie Watched</strong>
+                        <div class="row-grid">
+                            <div><p style="font-size: 11px; font-weight: bold;">Call Me By Your Name</p><iframe class="preview-embed" src="https://api.anbou.com/cms/web/share/detail?id=8586&category=0&episodeId=39566&language=en&clientType=android_Vivo"></iframe></div>
+                            <div><p style="font-size: 11px; font-weight: bold;">She's The Man</p><iframe class="preview-embed" src="https://api.anbou.com/cms/web/share/detail?id=9695&category=0&episodeId=43054&language=en&clientType=android_Vivo"></iframe></div>
+                        </div>
+                    </div>
+                    <div class="bubble-box full-width">
+                        <strong>Current Playlist</strong>
+                        <div class="music-line">
+                            <div class="music-item"><p style="font-size: 9px;">Chase Atlantic - Moonlight</p><iframe class="music-embed" src="https://www.youtube.com/embed/vUNK5rIssww?si=AVrZims3R5cgE_Qe"></iframe></div>
+                            <div class="music-item"><p style="font-size: 9px;">Justin Timberlake - Mirrors</p><iframe class="music-embed" src="https://www.youtube.com/embed/uuZE_IRwLNI?si=GSOn5V2KbRp4cwhZ"></iframe></div>
+                            <div class="music-item"><p style="font-size: 9px;">Chris Brown - Forever</p><iframe class="music-embed" src="https://www.youtube.com/embed/5sMKX22BHeE?si=N4X3M_uk8677Yv_j"></iframe></div>
+                            <div class="music-item"><p style="font-size: 9px;">Troye Sivan - Strawberries and Cigarettes</p><iframe class="music-embed" src="https://www.youtube.com/embed/Mw5mAozjC6M?si=l0OhJnIQqEcVN5CQ"></iframe></div>
+                            <div class="music-item"><p style="font-size: 9px;">BTS - Dimple</p><iframe class="music-embed" src="https://www.youtube.com/embed/BGQveM9aiBM?si=sv_L94bRy5fM4mnd"></iframe></div>
+                        </div>
+                    </div>
+                    <div class="bubble-box full-width"><strong>Career Goals</strong><p>Motivated  office administrative student aiming to provide exceptional client communication, managing multi-line phone systems, and supporting executive staff to ensure a welcoming and productive office environment.</p></div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script>function togglePanel() { document.getElementById('sidePanel').classList.toggle('collapsed'); }</script>
+</body>
+</html>

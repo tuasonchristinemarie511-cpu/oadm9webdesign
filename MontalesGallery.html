@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Gallery</title>
+    <link rel="stylesheet" href="Style.css">
+    <style>.album-section { margin-bottom: 20px; } .album-title { font-size: 12px; font-weight: 800; color: #a38cf7; margin-bottom: 8px; border-bottom: 1px solid #eee; padding-bottom: 4px; }</style>
+</head>
+<body>
+    <div class="main-hub-container">
+        <section class="hub-card">
+            <div class="profile-header">
+                <div class="profile-pic-box"><img src="dani0.jfif" alt="Daniela" class="profile-img"></div>
+                <div><h2 class="user-name">Daniela A. Montales</h2><p class="role-text">Office Administration Student</p></div>
+            </div>
+            <hr class="cute-divider">
+            <div class="nav-flex-wrapper">
+                <aside class="internal-side-panel" id="sidePanel">
+                    <button class="toggle-btn" onclick="togglePanel()">☰</button>
+                    <a href="Index.html" class="logout-btn">Log Out</a>
+                </aside>
+                <div class="button-nav-line">
+                    <a href="MontalesProfile.html" class="cute-btn">About Me</a>
+                    <a href="MontalesGallery.html" class="cute-btn">Gallery</a>
+                    <a href="MontalesEducational.html" class="cute-btn">Educational Background</a>
+                    <a href="MontalesOAd.html" class="cute-btn">Office Administration</a>
+                </div>
+            </div>
+            <div class="album-section">
+                <h3 class="album-title">M E</h3>
+                <div class="insta-grid">
+                    <div class="insta-item"><img src="dani1.jfif"></div>
+                    <div class="insta-item"><img src="dani2.jfif"></div>
+                    <div class="insta-item"><img src="dani5.jfif"></div>
+                    <div class="insta-item"><img src="dani4.jfif"></div>
+                </div>
+            </div>
+            <div class="album-section">
+                <h3 class="album-title">ME   A L S O</h3> 
+                <div class="insta-grid">
+                    <div class="insta-item"><img src="dani7.jfif"></div>
+                    <div class="insta-item"><img src="dani6.jfif"></div>
+                    <div class="insta-item"><img src="dani8.jfif"></div>
+                    <div class="insta-item"><img src="dani9.jfif"></div>
+                    <div class="insta-item"><img src="dani10.jfif"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script>function togglePanel() { document.getElementById('sidePanel').classList.toggle('collapsed'); }</script>
+</body>
+</html>

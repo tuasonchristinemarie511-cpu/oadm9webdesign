@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Gallery</title>
+    <link rel="stylesheet" href="Style.css">
+    <style>.album-section { margin-bottom: 20px; } .album-title { font-size: 12px; font-weight: 800; color: #a38cf7; margin-bottom: 8px; border-bottom: 1px solid #eee; padding-bottom: 4px; }</style>
+</head>
+<body>
+    <div class="main-hub-container">
+        <section class="hub-card">
+            <div class="profile-header">
+                <div class="profile-pic-box"><img src="S1Prof.png" alt="Maryjoy" class="profile-img"></div>
+                <div><h2 class="user-name">Maryjoy B. Superales</h2><p class="role-text">Office Administration Student</p></div>
+            </div>
+            <hr class="cute-divider">
+            <div class="nav-flex-wrapper">
+                <aside class="internal-side-panel" id="sidePanel">
+                    <button class="toggle-btn" onclick="togglePanel()">☰</button>
+                    <a href="Index.html" class="logout-btn">Log Out</a>
+                </aside>
+                <div class="button-nav-line">
+                    <a href="SuperalesProfile.html" class="cute-btn">About Me</a>
+                    <a href="SuperalesGallery.html" class="cute-btn">Gallery</a>
+                    <a href="SuperalesEducational.html" class="cute-btn">Educational Background</a>
+                    <a href="SuperalesOAd.html" class="cute-btn">Office Administration</a>
+                </div>
+            </div>
+            <div class="album-section">
+                <h3 class="album-title">Lost in the City</h3>
+                <div class="insta-grid">
+                    <div class="insta-item"><img src="S1.jpg"></div>
+                    <div class="insta-item"><img src="S4.jpg"></div>
+                    <div class="insta-item"><img src="S3.jpg"></div>
+                    <div class="insta-item"><img src="S2.jpg"></div>
+                </div>
+            </div>
+            <div class="album-section">
+                <h3 class="album-title">K i n g ' s C u p</h3>
+                <div class="insta-grid">
+                    <div class="insta-item"><img src="S5.jpeg"></div>
+                    <div class="insta-item"><img src="S9.jpeg"></div>
+                    <div class="insta-item"><img src="S6.jpg"></div>
+                    <div class="insta-item"><img src="S7.png"></div>
+                    <div class="insta-item"><img src="S8.png"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script>function togglePanel() { document.getElementById('sidePanel').classList.toggle('collapsed'); }</script>
+</body>
+</html>
